@@ -1,0 +1,23 @@
+Selected ARMA residual Ljung-Box tests
+=======================================
+Estimation method: maximum likelihood (ML); all models include a mean term.
+H0: residual autocorrelations through the specified lag are jointly zero.
+The Ljung-Box degrees of freedom are adjusted by p+q.
+
+Model fit metrics:
+     model log_likelihood       AIC       BIC
+ ARMA(1,0)       6142.112 -12278.22 -12260.74
+ ARMA(0,0)       6138.966 -12273.93 -12262.27
+ ARMA(3,2)       6148.294 -12282.59 -12241.79
+
+Ljung-Box results:
+     model lag fitdf statistic test_df    p_value residual_white_noise
+ ARMA(1,0)  10     1 11.000144       9 0.27569907                 TRUE
+ ARMA(1,0)  20     1 19.277006      19 0.43919983                 TRUE
+ ARMA(1,0)  30     1 28.127166      29 0.51112152                 TRUE
+ ARMA(0,0)  10     0 17.496907      10 0.06406673                 TRUE
+ ARMA(0,0)  20     0 26.097999      20 0.16259961                 TRUE
+ ARMA(0,0)  30     0 35.424493      30 0.22752293                 TRUE
+ ARMA(3,2)  10     5  1.120363       5 0.95228547                 TRUE
+ ARMA(3,2)  20     5  6.421887      15 0.97175690                 TRUE
+ ARMA(3,2)  30     5 13.822477      25 0.96473923                 TRUE

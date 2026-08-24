@@ -1,0 +1,8 @@
+ACF/PACF significant lags for WTI log returns
+==============================================
+Observations: 2511
+Maximum lag: 30
+Approximate 95% confidence bound: +/-0.039114
+Significant ACF lags: 1, 3, 20
+Significant PACF lags: 1, 3, 20
+Note: ACF/PACF suggests candidate orders; compare candidate ARMA models using AIC/BIC and residual diagnostics.

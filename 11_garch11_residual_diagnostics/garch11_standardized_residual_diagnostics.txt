@@ -1,0 +1,20 @@
+ARMA(1,0)-GARCH(1,1) standardized residual diagnostics
+======================================================
+Ljung-Box H0: standardized residuals have no autocorrelation through the specified lag.
+The Ljung-Box degrees of freedom are adjusted for the ARMA(1,0) mean model.
+ARCH-LM H0: squared standardized residuals have no remaining ARCH effects through the specified lag.
+
+Standardized residual Ljung-Box tests:
+ lag ARMA_fitdf statistic test_df   p_value no_residual_autocorrelation
+  10          1  5.999659       9 0.7399524                        TRUE
+  20          1 11.618013      19 0.9012978                        TRUE
+  30          1 19.454899      29 0.9090620                        TRUE
+
+Standardized residual ARCH-LM tests:
+ lag observations LM_statistic df   p_value remaining_ARCH_effect
+   5         2506     4.292128  5 0.5081678                 FALSE
+  10         2501     7.689921 10 0.6590956                 FALSE
+  15         2496    12.762362 15 0.6206471                 FALSE
+  20         2491    16.149391 20 0.7073141                 FALSE
+
+Conclusion: no significant standardized-residual autocorrelation or remaining ARCH effects were detected.

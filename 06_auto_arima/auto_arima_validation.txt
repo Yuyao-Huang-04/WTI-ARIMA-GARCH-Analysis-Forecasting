@@ -1,0 +1,13 @@
+auto.arima validation for WTI log returns
+==========================================
+Search settings: d=0, non-seasonal, p/q=0..5, exact exhaustive search.
+A mean term was permitted; drift was disabled.
+
+ selection_criterion     model p q log_likelihood       AIC      AICc       BIC
+                 AIC ARMA(3,2) 3 2       6148.251 -12284.50 -12284.47 -12249.53
+                AICC ARMA(3,2) 3 2       6148.251 -12284.50 -12284.47 -12249.53
+                 BIC ARMA(0,0) 0 0       6138.928 -12275.86 -12275.85 -12270.03
+
+AIC-selected model: ARMA(3,2)
+AICc-selected model: ARMA(3,2)
+BIC-selected model: ARMA(0,0)

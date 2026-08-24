@@ -1,0 +1,10 @@
+ADF test for WTI price-level series
+===================================
+
+	Augmented Dickey-Fuller Test
+
+data:  wti_data$wti_price_usd
+Dickey-Fuller = -2.2009, Lag order = 13, p-value = 0.4933
+alternative hypothesis: stationary
+
+Conclusion: Do not reject H0 at the 5% level: the price-level series is non-stationary.

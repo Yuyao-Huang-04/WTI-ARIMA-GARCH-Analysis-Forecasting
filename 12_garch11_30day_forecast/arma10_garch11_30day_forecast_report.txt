@@ -1,0 +1,33 @@
+ARMA(1,0)-GARCH(1,1) 30-trading-day forecast
+================================================
+Forecasts are expressed in percentage return units.
+The 95% return interval uses the fitted normal innovation distribution.
+
+First 10 forecast horizons:
+ trading_day_ahead mean_return_percent volatility_percent
+                 1          0.05453685           1.454643
+                 2          0.02651240           1.463375
+                 3          0.02738363           1.471983
+                 4          0.02735655           1.480471
+                 5          0.02735739           1.488841
+                 6          0.02735736           1.497095
+                 7          0.02735736           1.505236
+                 8          0.02735736           1.513266
+                 9          0.02735736           1.521188
+                10          0.02735736           1.529004
+ lower_95_return_percent upper_95_return_percent
+               -2.796512                2.905585
+               -2.841650                2.894675
+               -2.857651                2.912418
+               -2.874313                2.929026
+               -2.890716                2.945431
+               -2.906894                2.961609
+               -2.922850                2.977565
+               -2.938589                2.993304
+               -2.954116                3.008831
+               -2.969435                3.024150
+
+Day 1 mean return: 0.054537%
+Day 1 volatility: 1.454643%
+Day 30 mean return: 0.027357%
+Day 30 volatility: 1.665921%

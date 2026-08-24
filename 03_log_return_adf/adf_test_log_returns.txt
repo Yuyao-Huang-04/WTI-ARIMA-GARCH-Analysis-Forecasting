@@ -1,0 +1,11 @@
+ADF test for WTI log-return series
+==================================
+
+	Augmented Dickey-Fuller Test
+
+data:  log_return_data$log_return
+Dickey-Fuller = -13.468, Lag order = 13, p-value = 0.01
+alternative hypothesis: stationary
+
+Note: tseries reports 0.01 when the actual p-value is below 0.01.
+Conclusion: Reject H0 at the 5% level: the log-return series is stationary.

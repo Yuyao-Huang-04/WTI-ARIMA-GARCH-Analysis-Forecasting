@@ -1,0 +1,27 @@
+ARMA model comparison for WTI log returns
+=========================================
+Estimation method: maximum likelihood (ML)
+All models include a mean term.
+Lower AIC/BIC indicates a preferred model.
+
+     model p q log_likelihood      AIC      BIC  delta_AIC delta_BIC AIC_rank
+ ARMA(1,0) 1 0        6142.11 -12278.2 -12260.7 0.00000000   1.53646        1
+ ARMA(0,1) 0 1        6142.11 -12278.2 -12260.7 0.00180116   1.53826        2
+ ARMA(2,0) 2 0        6142.11 -12276.2 -12252.9 1.99831052   9.36321        3
+ ARMA(0,2) 0 2        6142.11 -12276.2 -12252.9 2.00130327   9.36620        4
+ ARMA(1,1) 1 1        6142.11 -12276.2 -12252.9 2.00291847   9.36782        5
+ ARMA(2,1) 2 1        6142.11 -12274.2 -12245.1 3.99993351  17.19327        6
+ ARMA(1,2) 1 2        6142.11 -12274.2 -12245.1 4.00123263  17.19457        7
+ ARMA(0,0) 0 0        6138.97 -12273.9 -12262.3 4.29197503   0.00000        8
+ BIC_rank
+        2
+        3
+        4
+        5
+        6
+        7
+        8
+        1
+
+Best model by AIC: ARMA(1,0)
+Best model by BIC: ARMA(0,0)

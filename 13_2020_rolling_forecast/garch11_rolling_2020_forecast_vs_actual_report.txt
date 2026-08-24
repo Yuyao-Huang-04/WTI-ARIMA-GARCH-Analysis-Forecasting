@@ -1,0 +1,49 @@
+WTI 2020 actual versus rolling ARMA(1,0)-GARCH(1,1) forecast
+=================================================================
+Evaluation window: all trading-day observations in 2020.
+Forecast type: fixed-parameter rolling one-step-ahead forecast.
+Model parameters were estimated once on 2010-2019 data and were not re-estimated during 2020.
+Each forecast uses information available through the previous trading day only.
+After the actual return is observed, its residual updates the next day's GARCH variance.
+No random simulation is used; conditional volatility is computed by the GARCH recursion.
+Actual returns are log differences of Full_Raw WTI prices, expressed in percent.
+Non-positive prices were set to missing and linearly interpolated over calendar time.
+The first return uses the verified 2019-12-31 price of USD 61.14 as its base.
+
+Date range: 2020-01-02 to 2020-12-31
+Rolling one-step forecasts: 252
+First-step mean recursion check versus rugarch: 0e+00
+First-step volatility recursion check versus rugarch: 0e+00
+Interpolated price observations: 1
+       date original_price_usd interpolated_price_usd
+ 2020-04-20             -36.98                  11.26
+Mean absolute error: 3.904696 percentage points
+Root mean squared error: 7.700156 percentage points
+95% interval coverage: 93.25%
+Average forecast volatility: 5.412396%
+
+First 5 comparison rows:
+ rolling_forecast_number       date original_price_usd interpolated_price_usd
+                       1 2020-01-02              61.17                  61.17
+                       2 2020-01-03              63.00                  63.00
+                       3 2020-01-06              63.27                  63.27
+                       4 2020-01-07              62.70                  62.70
+                       5 2020-01-08              59.65                  59.65
+ price_was_interpolated actual_log_return_percent forecast_mean_return_percent
+                  FALSE                0.04905568                   0.05453685
+                  FALSE                2.94778531                   0.02668280
+                  FALSE                0.42765568                  -0.06343372
+                  FALSE               -0.90498355                   0.01491278
+                  FALSE               -4.98672991                   0.05634224
+ forecast_volatility_percent lower_95_return_percent upper_95_return_percent
+                    1.454643               -2.796512                2.905585
+                    1.419382               -2.755255                2.808621
+                    1.559370               -3.119743                2.992875
+                    1.524209               -2.972483                3.002308
+                    1.502815               -2.889121                3.001806
+ forecast_error_percent inside_95_interval
+           -0.005481173               TRUE
+            2.921102512              FALSE
+            0.491089394               TRUE
+           -0.919896331               TRUE
+           -5.043072150              FALSE

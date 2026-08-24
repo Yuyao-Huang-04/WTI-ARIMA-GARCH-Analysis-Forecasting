@@ -1,0 +1,25 @@
+ARMA(1,0)-GARCH model comparison
+================================
+Convention: p = ARCH order; q = GARCH order.
+Innovation distribution: normal.
+Estimation: joint maximum likelihood using rugarch with the hybrid solver.
+Input scale: percentage log returns.
+AIC and BIC below are standard full-sample information criteria; lower is preferred.
+
+                model p_ARCH q_GARCH convergence parameters log_likelihood
+ ARMA(1,0)-GARCH(1,1)      1       1           0          5      -5190.250
+ ARMA(1,0)-GARCH(1,2)      1       2           0          6      -5190.074
+ ARMA(1,0)-GARCH(2,1)      2       1           0          6      -5190.282
+ ARMA(1,0)-GARCH(2,2)      2       2           0          7      -5190.074
+ ARMA(1,0)-GARCH(2,0)      2       0           0          5      -5300.551
+ ARMA(1,0)-GARCH(1,0)      1       0           0          4      -5349.234
+      AIC      BIC  delta_AIC  delta_BIC AIC_rank BIC_rank
+ 10390.50 10419.64   0.000000   0.000000        1        1
+ 10392.15 10427.12   1.648292   7.476728        2        2
+ 10392.56 10427.53   2.063091   7.891527        3        3
+ 10394.15 10434.95   3.648301  15.305174        4        4
+ 10611.10 10640.24 220.602455 220.602455        5        5
+ 10706.47 10729.78 315.967239 310.138803        6        6
+
+Best model by AIC: ARMA(1,0)-GARCH(1,1)
+Best model by BIC: ARMA(1,0)-GARCH(1,1)

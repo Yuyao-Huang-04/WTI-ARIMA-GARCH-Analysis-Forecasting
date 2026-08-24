@@ -1,0 +1,2 @@
+"model","convergence_code","converged","finite_robust_standard_errors","omega_positive","ARCH_parameters_nonnegative","GARCH_parameters_nonnegative","persistence_alpha_plus_beta","covariance_stationary","shock_half_life_trading_days","long_run_variance_percent_squared","long_run_daily_volatility_percent"
+"ARMA(1,0)-GARCH(1,1)",0,TRUE,TRUE,TRUE,TRUE,TRUE,0.991720133622815,TRUE,83.3677247501821,5.19326668251081,2.27887399443471

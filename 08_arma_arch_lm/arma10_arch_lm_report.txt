@@ -1,0 +1,13 @@
+ARCH-LM tests for ARMA(1,0) residuals
+====================================
+H0: there are no ARCH effects through the specified lag.
+H1: ARCH effects are present.
+The LM statistic is n * R-squared from the auxiliary regression of squared residuals on their lags.
+
+ lag observations LM_statistic df      p_value ARCH_effect
+   5         2506     190.2915  5 3.384572e-39        TRUE
+  10         2501     224.2829 10 1.355400e-42        TRUE
+  15         2496     246.2465 15 7.356684e-44        TRUE
+  20         2491     259.8301 20 1.182204e-43        TRUE
+
+Conclusion: Reject H0 at every tested lag; strong ARCH effects are present, supporting GARCH modeling.

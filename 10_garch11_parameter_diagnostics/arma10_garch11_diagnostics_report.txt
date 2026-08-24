@@ -1,0 +1,30 @@
+ARMA(1,0)-GARCH(1,1) convergence and persistence diagnostics
+============================================================
+Parameter inference uses robust standard errors.
+Returns were modeled in percentage units.
+
+Robust parameter significance:
+ parameter    estimate robust_standard_error robust_t_statistic robust_p_value
+        mu  0.02735736            0.03725930          0.7342426   0.4628009219
+       ar1 -0.03108828            0.02120674         -1.4659623   0.1426585707
+     omega  0.04299955            0.02622057          1.6399171   0.1010224058
+    alpha1  0.05993530            0.01627733          3.6821328   0.0002312908
+     beta1  0.93178483            0.02010540         46.3450069   0.0000000000
+ significant_5pct
+            FALSE
+            FALSE
+            FALSE
+             TRUE
+             TRUE
+
+Convergence and persistence:
+                model convergence_code converged finite_robust_standard_errors
+ ARMA(1,0)-GARCH(1,1)                0      TRUE                          TRUE
+ omega_positive ARCH_parameters_nonnegative GARCH_parameters_nonnegative
+           TRUE                        TRUE                         TRUE
+ persistence_alpha_plus_beta covariance_stationary shock_half_life_trading_days
+                   0.9917201                  TRUE                     83.36772
+ long_run_variance_percent_squared long_run_daily_volatility_percent
+                          5.193267                          2.278874
+
+Conclusion: convergence code = 0; alpha1 + beta1 = 0.99172; covariance stationary = TRUE; shock half-life = 83.37 trading days.
