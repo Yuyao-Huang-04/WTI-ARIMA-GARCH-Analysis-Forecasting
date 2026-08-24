@@ -4,7 +4,7 @@ This project analyzes WTI crude oil prices, models daily log returns, estimates 
 
 ## Overview
 
-The workflow uses WTI price data from 2010-2019 for model estimation and 2020 data for forecast evaluation. The original price series is non-stationary, while its log-return series is stationary. The final specification is an ARMA(1,0)-GARCH(1,1) model, equivalent to an ARIMA(1,0,0)-GARCH(1,1) model for the return series.
+The workflow uses WTI price data from 2010-2019 for model estimation and 2020 data for forecast evaluation. The original price series is non-stationary, while its log-return series is stationary. The final specification is an ARMA(1,0)-GARCH(1,1) model for the log-return series, equivalent to an ARIMA(1,1,0)-GARCH(1,1) model for the log-price series.
 
 The 2020 evaluation uses fixed model parameters and rolling one-step-ahead forecasts. Each day's realized return updates the residual and conditional variance used to forecast the following trading day, avoiding look-ahead bias.
 
