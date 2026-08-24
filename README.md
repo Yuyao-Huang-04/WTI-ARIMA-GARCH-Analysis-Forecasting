@@ -8,6 +8,10 @@ The workflow uses WTI price data from 2010-2019 for model estimation and 2020 da
 
 The 2020 evaluation uses fixed model parameters and rolling one-step-ahead forecasts. Each day's realized return updates the residual and conditional variance used to forecast the following trading day, avoiding look-ahead bias.
 
+## Analysis Workflow
+
+![Univariate Time Series Analysis](00_project_overview/Univariate%20Time%20Series%20Analysis.png)
+
 ## Main Results
 
 - Price-level ADF test: the WTI price series is non-stationary (`p = 0.4933`).
@@ -28,6 +32,7 @@ The negative WTI price recorded on 2020-04-20 is treated as missing and replaced
 | Directory | Contents |
 | --- | --- |
 | `00_data` | Training CSV and test Excel workbook |
+| `00_project_overview` | Univariate time-series analysis workflow |
 | `00_script` | Complete R analysis script |
 | `01_price_plot` | WTI price time-series plot |
 | `02_price_level_adf` | Price-level ADF test |
