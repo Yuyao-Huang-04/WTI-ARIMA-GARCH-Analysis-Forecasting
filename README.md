@@ -56,19 +56,8 @@ The negative WTI price recorded on 2020-04-20 is treated as missing and replaced
 - `rugarch`
 - `readxl`
 
-## Reproduction
-
-Run the complete workflow from the project root:
-
-```powershell
-& "D:\R\R-4.4.2\bin\Rscript.exe" "00_script\plot_wti_price.R"
-```
-
-The script creates the numbered output directories when necessary and writes every result to its corresponding analysis step.
-
 ## Notes
 
 - Returns and conditional volatility are modeled in percentage units.
 - In the GARCH notation used in this project, `p` is the ARCH order and `q` is the GARCH order.
 - Model innovations are assumed to follow a normal distribution.
-
